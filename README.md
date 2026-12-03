@@ -6,11 +6,11 @@ Water Project 3.0 is a self-contained web app for sharing and managing access to
 
 ## 🌊 Visit the site
 
-**https://mj146752-png.github.io/water-project/**
+**https://mj146752-png.github.io/water-project/water_launcher.html**
 
-## 📥 Official download
+## 📥 Download latest version
 
-**[index.html](./index.html)** is the official Water Project 3.0 file — the one and only file you need. It's a complete, self-contained app: no installer, no extra files, no setup. Right-click the link above → "Save link as" to download it, or open it straight in any browser.
+**[water_launcher.html](./water_launcher.html)** — always the latest version. It's a complete, self-contained app: no installer, no extra files, no setup. Right-click the link above → "Save link as" to download it, or open it straight in any browser.
 
 ## 🔄 Staying up to date
 
